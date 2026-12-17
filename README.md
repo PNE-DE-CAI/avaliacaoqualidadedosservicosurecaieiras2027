@@ -1,0 +1,1 @@
+# avaliacaoqualidadedosservicosurecaieiras2027
